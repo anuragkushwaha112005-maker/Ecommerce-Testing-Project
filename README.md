@@ -23,3 +23,11 @@ This project demonstrates manual and basic automation testing of an e-commerce w
 
 ## 🚀 Author
 Anurag Kushwaha
+
+##  Screenshots
+
+### Login Page
+![Login](Login.png.png)
+
+### Cart Page
+![Cart](Cart.png.png)
